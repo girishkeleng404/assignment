@@ -65,8 +65,9 @@ Year: 2025
 
 ## ⚙️ How to Run
 
-### 🧠 For C programs
+### 🧠 For programs to run
 ```bash
+### For C programs
 gcc filename.c -o output && ./output
 
 ### For C++ programs
